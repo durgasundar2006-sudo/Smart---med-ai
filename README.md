@@ -103,21 +103,49 @@ The application consists of dashboard, inventory monitoring, stock analysis, exp
 
 Project Screenshots
 
-Dashboard
 
-"Dashboard" (images/dashboard.png)
+## Application Screenshots
 
-Inventory Monitoring
+### 1. Dashboard
 
-"Inventory Monitoring" (images/inventory.png)
+![Dashboard](./dashboard.png)
 
-Hospital Overview
+![Dashboard Overview](./dashboard%201.png)
 
-"Hospital Overview" (images/hospital-overview.png)
+### 2. Hospital Inventory
 
-Expiry Alerts
+![Hospital Inventory](./hospital%20inventory.png)
 
-"Expiry Alerts" (images/expiry-alerts.png)
+![Hospital Inventory Details](./hospital%20inventory%201.png)
+
+### 3. Stock Prediction
+
+![Stock Prediction](./stock%20prediction.png)
+
+![Stock Prediction Details](./stock%20prediction%201.png)
+
+![Stock Prediction Analysis](./stock%20prediction%202.png)
+
+### 4. Expiry Monitoring
+
+![Expiry Monitoring](./expiry%20moniter.png)
+
+![Expiry Monitoring Details](./expiry%20moniter%201.png)
+
+![Expiry Monitoring Alerts](./expiry%20moniter%202.png)
+
+### 5. Medicine Redistribution
+
+![Medicine Redistribution](./redistribution.png)
+
+### 6. Emergency Medicine Discovery
+
+![Emergency Medicine Discovery](./discovery%20emergency.png)
+
+### 7. Procurement Planning
+
+![Procurement Planning](./procurement%20planning%201.png)
+
 
 Project Structure
 
