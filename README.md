@@ -81,7 +81,9 @@ System Flowchart
 
 The flowchart explains the overall application workflow, from accessing the dashboard to monitoring inventory and generating inventory insights.
 
-"System Flowchart" (images/system flowchart.jpg)
+## System Flowchart
+
+![System Flowchart](./system%20flowchart.jpg)
 
 Data Flow Diagram
 
