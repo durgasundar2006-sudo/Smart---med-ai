@@ -89,7 +89,9 @@ Data Flow Diagram
 
 The Data Flow Diagram illustrates how inventory information moves between the user interface, backend services, inventory processing, and AI insight generation.
 
-"Data Flow Diagram" (images/data flow-diagram.jpg)
+### Data Flow Diagram
+
+![Data Flow Diagram](./data%20flow%20diagram.jpg)
 
 System Components
 
