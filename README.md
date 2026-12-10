@@ -73,25 +73,25 @@ The application follows a frontend and backend architecture.
 
 The React frontend communicates with the Node.js and Express backend through API requests. The backend processes inventory-related information and provides data to the frontend.
 
-"System Architecture" (system architecture.jpg)
+"System Architecture" (images/system architecture.jpg)
 
 System Flowchart
 
 The flowchart explains the overall application workflow, from accessing the dashboard to monitoring inventory and generating inventory insights.
 
-"System Flowchart" (images/system-flowchart.png)
+"System Flowchart" (images/system flowchart.jpg)
 
 Data Flow Diagram
 
 The Data Flow Diagram illustrates how inventory information moves between the user interface, backend services, inventory processing, and AI insight generation.
 
-"Data Flow Diagram" (images/data-flow-diagram.png)
+"Data Flow Diagram" (images/data flow-diagram.jpg)
 
 System Components
 
 The application consists of dashboard, inventory monitoring, stock analysis, expiry intelligence, redistribution, procurement planning, and AI insight components.
 
-"System Components" (images/system-components.png)
+"System Components" (images/system components.jpg)
 
 Project Screenshots
 
