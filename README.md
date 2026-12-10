@@ -73,7 +73,7 @@ The application follows a frontend and backend architecture.
 
 The React frontend communicates with the Node.js and Express backend through API requests. The backend processes inventory-related information and provides data to the frontend.
 
-"System Architecture" (images/system-architecture.png)
+"System Architecture" (system architecture.jpg)
 
 System Flowchart
 
