@@ -97,7 +97,9 @@ System Components
 
 The application consists of dashboard, inventory monitoring, stock analysis, expiry intelligence, redistribution, procurement planning, and AI insight components.
 
-"System Components" (images/system components.jpg)
+### System Component Diagram
+
+![System Component Diagram](./system%20component%20diagram.jpg)
 
 Project Screenshots
 
