@@ -1,0 +1,6 @@
+{
+  "name": "SmartMed AI",
+  "description": "Intelligent Hospital Medicine Inventory and Supply Management System",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
