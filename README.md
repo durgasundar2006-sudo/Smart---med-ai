@@ -168,7 +168,7 @@ Prerequisites
 
 Step 1: Clone the Repository
 
-git clone https://github.com/YOUR-GITHUB-USERNAME/SmartMed-AI.git
+git clone https://github.com/durgasundar2006-sudo/Smart---med-ai/blob/main/README.md?plain=1
 
 Step 2: Open the Project
 
